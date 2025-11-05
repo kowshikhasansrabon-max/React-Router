@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+.bgp{
+    background-color: #59B87E;
+}
+
+.cp{
+    color: #253D4E;
+}
+
+.tp{
+    font-size: 16px;
+}
